@@ -1,20 +1,22 @@
-# Leonida Explorer — GTA VI Interactive Map
+# Leonida Explorer — GTA VI map companion
 
-A static GitHub Pages companion site for exploring the community-maintained GTA VI map of Leonida.
+A responsive fan-made companion site for the community-maintained Leonida map.
 
 ## Features
-- Responsive landing page and embedded interactive Leonida map
-- Map search, category layers, location details and browser-based found tracking are provided by the embedded Open GTA 6 Map project
-- Quick navigation for missions, secrets, vehicles, collectibles, weapons and places
-- No build step required; GitHub Pages serves the static HTML directly
+- Embedded interactive Leonida map with full-screen link.
+- Searchable location directory loaded from upstream community JSON data.
+- Filters for collectibles, activities, crime, places, other, found and not found.
+- Personal found checklist with browser storage and progress counters.
+- Responsive desktop and mobile layout.
 
-## Deploy
-This project lives in the `gta6-map/` subfolder of the `TooHazey.github.io` repository.
+## Data source
+- https://gta6.fbritoferreira.com/data/locations.json
+- https://gta6.fbritoferreira.com/data/places.json
+- https://gta6.fbritoferreira.com/data/categories.json
 
-After the commit is published, visit:
+Upstream project: [fbritoferreira/gta6](https://github.com/fbritoferreira/gta6). Data can change and may include community-reported or speculative locations. See the upstream repository for current licence and attribution requirements.
+
+## Publish
 https://toohazey.github.io/gta6-map/
 
-## Map data and attribution
-The interactive map is embedded from [Open GTA 6 Map](https://github.com/fbritoferreira/gta6), which publishes Leonida map tiles and location data for reuse. Map tiles and location data are attributed to GTADB.ORG and contributors under CC BY 4.0 where applicable. See the upstream project's [license and data notes](https://github.com/fbritoferreira/gta6#license).
-
-This is an unofficial fan project and is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA VI, Leonida and related names and artwork are the property of their respective owners.
+No build step is required.
